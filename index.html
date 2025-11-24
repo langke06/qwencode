@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>我的导航网站</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>我的导航网站</h1>
+            <p>便捷访问您喜爱的网站</p>
+        </div>
+    </header>
+    
+    <main>
+        <div class="container">
+            <div class="search-box">
+                <input type="text" id="searchInput" placeholder="搜索网站...">
+                <button id="searchBtn">搜索</button>
+            </div>
+            
+            <div class="category-section">
+                <h2>常用网站</h2>
+                <div class="category-grid">
+                    <div class="category-item">
+                        <h3>社交媒体</h3>
+                        <div class="links-grid">
+                            <a href="https://www.facebook.com" target="_blank">Facebook</a>
+                            <a href="https://www.twitter.com" target="_blank">Twitter</a>
+                            <a href="https://www.instagram.com" target="_blank">Instagram</a>
+                            <a href="https://www.weibo.com" target="_blank">微博</a>
+                        </div>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>搜索引擎</h3>
+                        <div class="links-grid">
+                            <a href="https://www.google.com" target="_blank">Google</a>
+                            <a href="https://www.baidu.com" target="_blank">百度</a>
+                            <a href="https://www.bing.com" target="_blank">Bing</a>
+                            <a href="https://duckduckgo.com" target="_blank">DuckDuckGo</a>
+                        </div>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>学习资源</h3>
+                        <div class="links-grid">
+                            <a href="https://www.github.com" target="_blank">GitHub</a>
+                            <a href="https://www.stackoverflow.com" target="_blank">Stack Overflow</a>
+                            <a href="https://www.coursera.org" target="_blank">Coursera</a>
+                            <a href="https://www.khanacademy.org" target="_blank">Khan Academy</a>
+                        </div>
+                    </div>
+                    
+                    <div class="category-item">
+                        <h3>娱乐休闲</h3>
+                        <div class="links-grid">
+                            <a href="https://www.youtube.com" target="_blank">YouTube</a>
+                            <a href="https://www.netflix.com" target="_blank">Netflix</a>
+                            <a href="https://www.bilibili.com" target="_blank">Bilibili</a>
+                            <a href="https://www.twitch.tv" target="_blank">Twitch</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="custom-links-section">
+                <h2>自定义链接</h2>
+                <div class="add-link-form">
+                    <input type="text" id="linkName" placeholder="链接名称">
+                    <input type="text" id="linkUrl" placeholder="链接地址">
+                    <button id="addLinkBtn">添加链接</button>
+                </div>
+                <div id="customLinksContainer" class="custom-links-grid">
+                    <!-- 自定义链接将在这里显示 -->
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer>
+        <div class="container">
+            <p>&copy; 2025 我的导航网站. 保留所有权利.</p>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>
